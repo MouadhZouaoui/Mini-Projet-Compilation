@@ -1,0 +1,39 @@
+// =====================================================
+// TEST DES ERREURS LEXICALES ET SYNTAXIQUES - MiniLang
+// =====================================================
+
+// 1. Caractère illégal
+a = 5 @ 2;
+
+// 2. Chaîne non fermée (erreur lexicale)
+a = "test;
+
+// 3. Identifiant mal formé (commence par un chiffre)
+1x = 10;
+
+// 4. Parenthèse non fermée
+a = (2 + 3;
+
+// 5. Mot-clé mal orthographié
+iff a > 0 alors afficher(1); finsi
+
+// 6. 'sinon' sans 'si'
+sinon afficher(1); finsi
+
+// 7. 'finsi' sans 'si'
+afficher(1); finsi
+
+// 8. Boucle 'tantque' sans 'faire'
+tantque a < 5 afficher(a); fintantque
+
+// 9. Boucle 'pour' avec 'pas' négatif sans espace (syntaxe correcte acceptée ? à tester)
+pour i = 10 to 1 pas-1 faire afficher(i); finpour
+
+// 10. Division par zéro (erreur sémantique, pas syntaxique)
+a = 5 / 0;
+
+// 11. Variable non déclarée (erreur sémantique)
+afficher(z);
+
+// 12. Utilisation d'un mot-clé comme variable
+si = 5;
